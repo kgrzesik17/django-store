@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    font-family: 'roboto', sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 8rem;
+    background-color: rgb(145, 167, 217);
+}
+
+.flex-container {
+    display: flex;
+    /* justify-content: flex-start; */
+}
+
+.brand--name {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin: 0;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+#content {
+    /* flex: 2; */
+    width: 80%;
+}
+
+#aside {
+    /* flex: 2; */
+    width: 20%;
+}

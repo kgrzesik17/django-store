@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{% block title %}{% endblock %}</title>
+  <link href="{% static 'css/blog.css' %}" rel="stylesheet">
+</head>
+<body>
+    {% include 'aplikacja/includes/header.html' %}
+
+  <div class="flex-container">
+    <div id="content">
+      {% block content %}
+      {% endblock %}
+    </div>
+    <div id="sidebar">
+      <h2>Sklep elektroniczny</h2>
+      <p>To jest sklep elektroniczny Elektronika</p>
+    </div>
+  </div>
+  {% include 'aplikacja/includes/footer.html' %}
+</body>
+</html>
